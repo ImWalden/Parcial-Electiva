@@ -1,0 +1,11 @@
+C:\Users\juand\OneDrive\Documentos\parcial electiva\Rentals.Models\bin\Debug\net10.0\Rentals.Models.deps.json
+C:\Users\juand\OneDrive\Documentos\parcial electiva\Rentals.Models\bin\Debug\net10.0\Rentals.Models.dll
+C:\Users\juand\OneDrive\Documentos\parcial electiva\Rentals.Models\bin\Debug\net10.0\Rentals.Models.pdb
+C:\Users\juand\OneDrive\Documentos\parcial electiva\Rentals.Models\obj\Debug\net10.0\Rentals.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\juand\OneDrive\Documentos\parcial electiva\Rentals.Models\obj\Debug\net10.0\Rentals.Models.AssemblyInfoInputs.cache
+C:\Users\juand\OneDrive\Documentos\parcial electiva\Rentals.Models\obj\Debug\net10.0\Rentals.Models.AssemblyInfo.cs
+C:\Users\juand\OneDrive\Documentos\parcial electiva\Rentals.Models\obj\Debug\net10.0\Rentals.Models.csproj.CoreCompileInputs.cache
+C:\Users\juand\OneDrive\Documentos\parcial electiva\Rentals.Models\obj\Debug\net10.0\Rentals.Models.dll
+C:\Users\juand\OneDrive\Documentos\parcial electiva\Rentals.Models\obj\Debug\net10.0\refint\Rentals.Models.dll
+C:\Users\juand\OneDrive\Documentos\parcial electiva\Rentals.Models\obj\Debug\net10.0\Rentals.Models.pdb
+C:\Users\juand\OneDrive\Documentos\parcial electiva\Rentals.Models\obj\Debug\net10.0\ref\Rentals.Models.dll
